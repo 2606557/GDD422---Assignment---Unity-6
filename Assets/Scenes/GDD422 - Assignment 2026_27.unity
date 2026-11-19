@@ -423,6 +423,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 664240073596232536, guid: 772dffeff960cbb4180747fe327d2312, type: 3}
+      propertyPath: m_text
+      value: New Text
+      objectReference: {fileID: 0}
     - target: {fileID: 3865110015007413851, guid: 772dffeff960cbb4180747fe327d2312, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -442,6 +446,10 @@ PrefabInstance:
     - target: {fileID: 4063888581113723112, guid: 772dffeff960cbb4180747fe327d2312, type: 3}
       propertyPath: m_Name
       value: Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 6966784896072776722, guid: 772dffeff960cbb4180747fe327d2312, type: 3}
+      propertyPath: m_text
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 7063113151845639699, guid: 772dffeff960cbb4180747fe327d2312, type: 3}
       propertyPath: m_AnchorMax.y
