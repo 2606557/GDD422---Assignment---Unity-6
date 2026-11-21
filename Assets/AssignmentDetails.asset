@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f89b4880237f2414e8bb9da2b8fd4d70, type: 3}
   m_Name: AssignmentDetails
   m_EditorClassIdentifier: 
-  studentName: Name
+  studentName: Bea Pond
   assignmentName: MODULE CODE | Module Title
   mechanic1: "\u2022 Mechanic 1"
   mechanic2: "\u2022 Mechanic 2"
