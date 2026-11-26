@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   studentName: Bea Pond
   assignmentName: MODULE CODE | Module Title
-  mechanic1: "\u2022 Mechanic 1"
-  mechanic2: "\u2022 Mechanic 2"
-  mechanic3: "\u2022 Mechanic 3"
+  mechanic1: "\u2022 Health System"
+  mechanic2: "\u2022 Hurt Flash Effect"
+  mechanic3: "\u2022 Patrolling Enemy"
