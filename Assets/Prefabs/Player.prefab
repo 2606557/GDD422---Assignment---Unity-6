@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 5078180423136871823}
   - component: {fileID: 3173577002542936752}
   - component: {fileID: 2562422497720869548}
+  - component: {fileID: 3101337384811485735}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -85,6 +86,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -122,7 +126,7 @@ SpriteRenderer:
   m_SpriteSortPoint: 0
 --- !u!50 &8460967023498760771
 Rigidbody2D:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -133,8 +137,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.1
   m_GravityScale: 1.4
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -155,6 +159,7 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2758764307847310231}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -178,7 +183,8 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
   m_Offset: {x: 0, y: -0.1964226}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -189,12 +195,11 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 0.45749944, y: 0.5978013}
   m_EdgeRadius: 0
 --- !u!95 &3173577002542936752
 Animator:
-  serializedVersion: 5
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -208,6 +213,7 @@ Animator:
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
@@ -225,134 +231,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1f00157d7ad9bee42b625f815ab7e4a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxRunSpeed: 6
-  horizontalAccelerationTime: 0.2
-  accelerationCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0.01946388
-      outSlope: 0.01946388
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0.3147011
-    - serializedVersion: 3
-      time: 0.09516858
-      value: 0.035311356
-      inSlope: 1.1592337
-      outSlope: 1.1592337
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.28679588
-    - serializedVersion: 3
-      time: 0.33773217
-      value: 0.5290878
-      inSlope: 1.4856408
-      outSlope: 1.4856408
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  horizontalDecelerationTime: 0.22
-  decelerationCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 0.57169056
-      value: 0.08904931
-      inSlope: -0.77511996
-      outSlope: -0.77511996
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.17012846
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: -0.08518313
-      outSlope: -0.08518313
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.21294816
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  airControlMultiplier: 0.8
-  airControlResponsiveness: 1.5
-  jumpDuration: 0.1
-  jumpForceScale: 300
-  jumpForceCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: -0.065256685
-      outSlope: -0.065256685
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0.49831808
-    - serializedVersion: 3
-      time: 0.18304725
-      value: 0.91502184
-      inSlope: -1.2136956
-      outSlope: -1.2136956
-      tangentMode: 34
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 0.55050206
-      value: 0.19365305
-      inSlope: -1.4850432
-      outSlope: -1.4850432
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.22086397
-      outWeight: 0.17173696
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: -0.07621649
-      outSlope: -0.07621649
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.34971103
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  crouchHeightMultiplier: 0.5
-  crouchSpeedMultiplier: 0.5
+  moveAction: {fileID: 0}
+  jumpAction: {fileID: 0}
+  moveSpeed: 6
+  acceleration: 40
+  jumpForce: 10
+  airControl: 0.3
   groundCheck: {fileID: 2496410234317392731}
   groundCheckRadius: 0.1
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  crouchHeightMultiplier: 0.5
+  crouchSpeedMultiplier: 0.5
+  characterSprite: {fileID: 0}
+  spriteFacesRight: 1
+--- !u!114 &3101337384811485735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2758764307847310231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a96f6430e684a74e99b884c80241119, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Health: 3
