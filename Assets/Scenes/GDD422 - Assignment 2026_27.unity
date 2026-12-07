@@ -580,13 +580,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -8647918923106715533, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2758764307847310231, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6424521106686686579}
+    - targetCorrespondingSourceObject: {fileID: 1091177560254195859, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
 --- !u!1 &6424521106686686578 stripped
 GameObject:
@@ -605,6 +609,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8a96f6430e684a74e99b884c80241119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  Health: 3
+  healthTextDisplay: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
