@@ -22,5 +22,6 @@ public class HealthAttribute : MonoBehaviour
     void Update()
     {
         healthTextDisplay.text =  Health.ToString();
+
     }
 }
