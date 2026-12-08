@@ -5,7 +5,7 @@ public class HealthAttribute : MonoBehaviour
 {
 
     [Range(1, 10)]
-    [SerializeField] private int Health = 3;
+    [SerializeField] public int Health = 3;
 
     // temporary debug display
     public TMP_Text healthTextDisplay;
