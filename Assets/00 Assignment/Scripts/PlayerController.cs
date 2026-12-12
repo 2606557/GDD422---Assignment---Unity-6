@@ -1,7 +1,7 @@
 using UnityEngine;
 using TMPro;
 
-public class HealthAttribute : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
 
     [Range(1, 10)]
@@ -12,16 +12,12 @@ public class HealthAttribute : MonoBehaviour
 
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
-        healthTextDisplay.text =  Health.ToString();
-
     }
 }
