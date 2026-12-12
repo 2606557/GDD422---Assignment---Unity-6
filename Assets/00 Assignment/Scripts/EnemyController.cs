@@ -13,6 +13,4 @@ public class EnemyController : MonoBehaviour
     {
         
     }
-
-    void OnColl
 }
