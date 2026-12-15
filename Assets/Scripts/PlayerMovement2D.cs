@@ -18,6 +18,7 @@ public class PlayerMovement2D : MonoBehaviour
     [SerializeField] private InputActionReference moveAction;
     [SerializeField] private InputActionReference jumpAction;
 
+
     // MOVEMENT (SHORT FUSE)
 
     [Range(1f, 12f)][SerializeField] private float moveSpeed = 6f;
@@ -52,6 +53,9 @@ public class PlayerMovement2D : MonoBehaviour
     private bool grounded;
     private bool crouching;
     private float currentSpeed;
+
+    public GameObject Heart;
+    public Canvas GUICanvas;
 
     public int FacingDirection { get; private set; } = 1;
 
@@ -167,6 +171,8 @@ public class PlayerMovement2D : MonoBehaviour
     private void OnJump(InputAction.CallbackContext context)
     {
         jumpRequested = true;
+        Instantiate(Heart, new Vector3(600, 300, 0), Quaternion.identity, GUICanvas.transform);
+
     }
 
     // JUMP (SHORT FUSE)
