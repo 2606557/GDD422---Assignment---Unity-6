@@ -54,9 +54,6 @@ public class PlayerMovement2D : MonoBehaviour
     private bool crouching;
     private float currentSpeed;
 
-    public GameObject Heart;
-    public Canvas GUICanvas;
-
     public int FacingDirection { get; private set; } = 1;
 
     private void Awake()
@@ -171,8 +168,6 @@ public class PlayerMovement2D : MonoBehaviour
     private void OnJump(InputAction.CallbackContext context)
     {
         jumpRequested = true;
-        Instantiate(Heart, new Vector3(600, 300, 0), Quaternion.identity, GUICanvas.transform);
-
     }
 
     // JUMP (SHORT FUSE)
