@@ -15,7 +15,7 @@ public class GameManager : MonoBehaviour
     {
         Instance = this;
 
-        GenerateHealthUI();
+        DrawHealthUI();
 
         Debug.Log("GameManager Awake");
 
@@ -34,11 +34,15 @@ public class GameManager : MonoBehaviour
         Debug.Log("finished coroutine");
     }
 
-    private void GenerateHealthUI()
+    public void DrawHealthUI()
     {
+        foreach (Transform child in GUICanvas.transform)
+        {
+            GameObject.Destroy(child.gameObject);
+        }
         for (int i = 1; i < player.Health + 1; i++)
         {
-            Instantiate(Heart, new Vector3(650 - (i * 48), 350, 0), Quaternion.identity, GUICanvas.transform);
+            Instantiate(Heart, new Vector3(910 - (i * 48), 460, 0), Quaternion.identity, GUICanvas.transform);
         }
     }
 
