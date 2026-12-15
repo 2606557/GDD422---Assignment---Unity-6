@@ -276,6 +276,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ceb730ac754552d4dbffcf0404ed04b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  gameManager: {fileID: 2133696378}
 --- !u!61 &831613774
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -499,6 +500,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd8bbfabddd8c36489b1ad23069bffdc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  player: {fileID: 6424521106686686580}
 --- !u!4 &2133696379
 Transform:
   m_ObjectHideFlags: 0
@@ -802,6 +804,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
   Health: 3
   healthTextDisplay: {fileID: 0}
+--- !u!114 &6424521106686686580 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3101337384811485735, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
+  m_PrefabInstance: {fileID: 6424521106686686577}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6424521106686686578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a96f6430e684a74e99b884c80241119, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

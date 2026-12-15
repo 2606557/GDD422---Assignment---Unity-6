@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AssignmentDetails
   m_EditorClassIdentifier: 
   studentName: Bea Pond
-  assignmentName: MODULE CODE | Module Title
+  assignmentName: GDD422 | Module Title
   mechanic1: "\u2022 Health System"
   mechanic2: "\u2022 Hurt Flash Effect"
   mechanic3: "\u2022 Patrolling Enemy"
