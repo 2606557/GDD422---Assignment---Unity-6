@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -6,6 +7,7 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private GameObject Heart;
     [SerializeField] private Canvas GUICanvas;
+    [SerializeField] private Canvas Canvas;
 
     [SerializeField] private PlayerController player;
 
@@ -17,6 +19,19 @@ public class GameManager : MonoBehaviour
 
         Debug.Log("GameManager Awake");
 
+
+        StartCoroutine(HideCoroutine());
+
+    }
+
+    IEnumerator HideCoroutine()
+    {
+        Debug.Log("started coroutine");
+
+        yield return new WaitForSeconds(5);
+        Canvas.gameObject.SetActive(false);
+
+        Debug.Log("finished coroutine");
     }
 
     private void GenerateHealthUI()
