@@ -288,7 +288,6 @@ GameObject:
   - component: {fileID: 8365044982158740666}
   - component: {fileID: 4166445106880177080}
   - component: {fileID: 4284945192654437563}
-  - component: {fileID: 1483971719253746674}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -427,19 +426,6 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
---- !u!114 &1483971719253746674
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4063888581113723112}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 96e514d22e47f4149b3e8b6737de745f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  healthDisplay: {fileID: 0}
 --- !u!1 &4439355887982006659
 GameObject:
   m_ObjectHideFlags: 0

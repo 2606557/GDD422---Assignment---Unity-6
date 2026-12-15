@@ -43,6 +43,6 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         // this is temp
-        healthTextDisplay.text = Health.ToString();
+        //healthTextDisplay.text = Health.ToString();
     }
 }
