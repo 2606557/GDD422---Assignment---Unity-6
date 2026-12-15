@@ -3,6 +3,7 @@ using UnityEngine;
 public class NewMonoBehaviourScript : MonoBehaviour
 {
     [SerializeField] private GameManager gameManager;
+    [SerializeField] private int damage;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -11,7 +12,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (player != null)
         {
             Debug.Log("player takes damage");
-            gameManager.PlayerHurt(1);
+            gameManager.PlayerHurt(damage);
         }
     }
 }

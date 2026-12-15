@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AssignmentDetails
   m_EditorClassIdentifier: 
   studentName: Bea Pond
-  assignmentName: GDD422 | Module Title
+  assignmentName: GDD422 | Prototyping & Programming Principles
   mechanic1: "\u2022 Health System"
   mechanic2: "\u2022 Hurt Flash Effect"
   mechanic3: "\u2022 Patrolling Enemy"
