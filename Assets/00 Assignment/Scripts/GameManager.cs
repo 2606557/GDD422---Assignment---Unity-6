@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEditor.Animations;
 using UnityEngine;
 
@@ -11,6 +12,10 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Canvas Canvas;
 
     [SerializeField] private PlayerController player;
+
+    [Header("Heart Lists")]
+    [SerializeField] private List<GameObject> activeHearts = new List<GameObject>();
+    [SerializeField] private List<GameObject> hiddenHearts = new List<GameObject>();
 
     private void Awake()
     {
@@ -45,8 +50,10 @@ public class GameManager : MonoBehaviour
         for (int i = 1; i < player.Health + 1; i++)
         {
             Instantiate(Heart, new Vector3(0, 0, 0), Quaternion.identity, GUICanvas.transform);
-            Heart.SetActive(true);
             Debug.Log("Heart " + i + " has been drawn");
+
+            activeHearts.Add(Heart);
+
         }
         
         // this was for nothing, unity has a system for a horizontal layout group in a canvas
@@ -60,6 +67,13 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("GameManager calls PlayerHurt");
         player.RemoveHealth(amount);
+
+        if (activeHearts.Remove(Heart))
+        {
+            hiddenHearts.Add(Heart);
+            Heart.SetActive(false);
+        }
+
     }
 
 
