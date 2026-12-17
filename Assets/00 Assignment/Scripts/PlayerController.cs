@@ -21,7 +21,7 @@ public class PlayerController : MonoBehaviour
 
         Health -= amount;
 
-        gameManager.DrawHealthUI();
+        
 
         Debug.Log(this.Health);
     }
@@ -31,8 +31,6 @@ public class PlayerController : MonoBehaviour
         Debug.Log("Adding " + amount + "HP");
 
         Health += amount;
-
-        gameManager.DrawHealthUI();
 
         Debug.Log(this.Health);
     }

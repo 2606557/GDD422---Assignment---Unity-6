@@ -1,4 +1,5 @@
 using System.Collections;
+using UnityEditor.Animations;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -36,14 +37,23 @@ public class GameManager : MonoBehaviour
 
     public void DrawHealthUI()
     {
+        Debug.Log("DrawHealthUI() has been called");
         foreach (Transform child in GUICanvas.transform)
         {
             GameObject.Destroy(child.gameObject);
         }
         for (int i = 1; i < player.Health + 1; i++)
         {
-            Instantiate(Heart, new Vector3(910 - (i * 48), 460, 0), Quaternion.identity, GUICanvas.transform);
+            Instantiate(Heart, new Vector3(0, 0, 0), Quaternion.identity, GUICanvas.transform);
+            Heart.SetActive(true);
+            Debug.Log("Heart " + i + " has been drawn");
         }
+        
+        // this was for nothing, unity has a system for a horizontal layout group in a canvas
+        // for (int i = 1; i < player.Health + 1; i++)
+        // {
+        //     Instantiate(Heart, new Vector3(400 - (i * 48), 0, 0), Quaternion.identity, GUICanvas.transform);
+        // }
     }
 
     public void PlayerHurt(int amount)
