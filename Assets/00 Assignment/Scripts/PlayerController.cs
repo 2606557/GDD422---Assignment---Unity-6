@@ -17,13 +17,20 @@ public class PlayerController : MonoBehaviour
 
     public void RemoveHealth(int amount)
     {
+        if (Health <= 0)
+        {
+            return;
+        }
         Debug.Log("Taking " + amount + "HP");
 
         Health -= amount;
 
-        
+        Debug.Log(Health);
 
-        Debug.Log(this.Health);
+        if (Health <= 0)
+        {
+            Debug.Log("Player should be dead");
+        }
     }
 
     public void AddHealth(int amount)
@@ -32,7 +39,7 @@ public class PlayerController : MonoBehaviour
 
         Health += amount;
 
-        Debug.Log(this.Health);
+        Debug.Log(Health);
     }
 
 

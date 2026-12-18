@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class DamageSource : MonoBehaviour
 {
     [SerializeField] private GameManager gameManager;
     [SerializeField] private int damage;
@@ -11,7 +11,6 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
         if (player != null)
         {
-            Debug.Log("player takes damage");
             gameManager.PlayerHurt(damage);
         }
     }
